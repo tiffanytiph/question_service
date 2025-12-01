@@ -1,0 +1,11 @@
+version: "3"
+services:
+  postgres:
+    image: postgres:16.4-alpine3.20
+    container_name: db-postgres16-quizapp
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: question_db
+    ports:
+      - 5431:5432

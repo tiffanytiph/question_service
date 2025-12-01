@@ -1,0 +1,11 @@
+id,category,difficulty,question,opt_one,opt_two,opt_three,opt_four,right_answer
+018fa2f2-5c3f-7c89-af33-4a67c998c801,JAVA,EASY,Which keyword is used to create a subclass in Java?,extend,extends,inherit,implements,b
+018fa2f2-5c3f-7e4a-bb79-5c32d998c802,JAVA,EASY,Which data type stores true or false values?,int,boolean,char,String,b
+018fa2f2-5c3f-7baa-8e12-6f11a998c803,JAVA,MEDIUM,Which Java collection does NOT allow duplicates?,List,Set,ArrayList,LinkedList,b
+018fa2f2-5c3f-7ccd-b19b-7a51c998c804,JAVA,MEDIUM,What does the 'final' keyword mean on a variable?,It can change,It cannot change,It becomes static,It becomes private,b
+018fa2f2-5c3f-7dde-cc89-8b76a998c805,JAVA,HARD,What is the default value of an uninitialized int in a class?,0,1,"null",undefined,a
+018fa2f2-5c3f-7a12-aa98-9c11c998c806,PYTHON,EASY,Which function is used to output text?,echo(),console.log(),print(),show(),c
+018fa2f2-5c3f-7f44-bc01-af88d998c807,PYTHON,EASY,Which syntax correctly creates a list?,"{1,2,3}","[1,2,3]","(1,2,3)","1,2,3",b
+018fa2f2-5c3f-7aef-91ab-bc22e998c808,PYTHON,MEDIUM,"What is the result of "len({'a':1,'b':2,'c':3})"?",1,2,3,4,c
+018fa2f2-5c3f-7d44-aac4-cd19f998c809,PYTHON,MEDIUM,Which keyword defines a function?,func,function,def,define,c
+018fa2f2-5c3f-7c9e-a571-dae5a998c80a,PYTHON,HARD,What is the time complexity of dict lookup?,O(n),O(log n),O(n log n),O(1),d
