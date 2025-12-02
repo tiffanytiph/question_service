@@ -12,4 +12,6 @@ eureka:
     register-with-eureka: true
     fetch-registry: true
     service-url:
-      defaultZone: http://localhost:8761/eureka
+      defaultZone: ${EUREKA_URL}
+    registry-fetch-interval-seconds: 5
+    initial-instance-info-replication-interval-seconds: 10
